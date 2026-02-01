@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+package-lock.json
+
+# Secret keys and wallets
+guideSecret.json
+*.secret
+*.key
+
+# Environment variables
+.env
+.env.*
+.env.local
+.env.production
+
+# API keys
+*api-key*
+
+# OS files
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# TypeScript build output
+dist/
+build/
+*.js
+*.js.map
+*.d.ts
+!tsconfig.json
+
+# Logs
+*.log
+npm-debug.log*
+
+# Archives
+*.rar
+*.zip
+*.tar.gz
+*.7z
+
+# Token related directories from other projects
+token/
+frontend-presale/
+Hugfree/
